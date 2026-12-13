@@ -9,7 +9,7 @@ Former Backend Developer at **JFrog**, **Waycare**, and **Bond** (B.Sc. in Compu
 
 ### Featured Open-Source Projects
 - **[PDF2MuseScore](https://github.com/tomermayost/pdf2musescore)** ([Microsoft Store](https://apps.microsoft.com/detail/9N6NCBWM3BHT) · [Website](https://tomermayost.github.io/pdf2musescore/)) — Local desktop AI optical music recognition (OMR) utility for Windows that converts sheet music PDFs, scans, and photos into editable MuseScore 4 (`.mscz`) and MusicXML files.
-- **[musicxml-instruments](https://github.com/tomermayost/musicxml-instruments)** — Open-source instrument semantics & MusicXML mapping library.
+- **[musicxml-instruments](https://github.com/tomermayost/musicxml-instruments)** ([PyPI](https://pypi.org/project/musicxml-instruments/)) — Open-source instrument semantics & MusicXML mapping library.
 
 ---
 
